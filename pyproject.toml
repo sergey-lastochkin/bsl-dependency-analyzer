@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name="1c-change-impact-analyzer"
+version="0.1.0"
+requires-python=">=3.11"
+description="Static-analysis engine for BSL/XML exports that builds symbol, call, query, metadata and entrypoint dependencies, computes blast radius and recommends regression tests."
+
+[project.optional-dependencies]
+dev=["pytest>=8,<9"]
+
+[tool.pytest.ini_options]
+testpaths=["tests"]
+pythonpath=["src", "."]
+addopts="-q"
